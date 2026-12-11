@@ -24,7 +24,7 @@
 </td>
 <td width="32%" align="center" valign="middle">
 
-<img src="https://media.giphy.com/media/tIeCLkB8geYtW/giphy.gif" width="220" alt="coding meme" />
+<img src="./meme.gif" width="220" alt="coding meme" />
 
 <sub>me, debugging at 3 AM 🐛</sub>
 
