@@ -4,16 +4,8 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=FF4D6D&center=true&vCenter=true&width=640&lines=Hello%20world%21%20I%27m%20Huy%20%F0%9F%91%8B;AI%20%26%20Machine%20Learning%20enthusiast%20%F0%9F%A4%96;Turning%20coffee%20into%20code%20%E2%98%95;Student%20%40%20IUH%20-%20Ho%20Chi%20Minh%20City%20%F0%9F%8E%93" alt="typing" />
 
-<br/>
-
-<img src="https://img.shields.io/badge/STUDENT-IUH-ff4d6d?style=for-the-badge&labelColor=1a1a2e" />
-<img src="https://img.shields.io/badge/FOCUS-AI%20%2F%20ML-ffd166?style=for-the-badge&labelColor=1a1a2e" />
-<img src="https://img.shields.io/badge/MOOD-CODING-06d6a0?style=for-the-badge&labelColor=1a1a2e" />
-<img src="https://komarev.com/ghpvc/?username=huyphanquoc1208&label=PROFILE+VIEWS&color=ff4d6d&style=for-the-badge" />
-
 </div>
 
-<br/>
 
 ## 😎 About me
 
