@@ -40,12 +40,6 @@
 </tr>
 </table>
 
-## 🌱 Currently
-
-- 🔥 Leveling up my skills in **AI & Deep Learning**
-- 🧪 Working on academic and personal coding projects
-- 🌍 Exploring real-world applications of **Machine Learning**
-
 ## 🛠️ Tech Arsenal
 
 **🧑‍💻 Languages**
@@ -86,33 +80,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="42" alt="figma" />
   <img src="https://skillicons.dev/icons?i=ps" height="42" alt="photoshop" />
 </p>
-
-## 🎭 Meme corner
-
-<div align="center">
-
-<img src="https://media4.giphy.com/media/v1.Y2lkPTZjMDliOTUycjR0a2lyODYwNGEzZDFxZnY5OXltOXprc250aHptOGdndmdjdmNpZSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/tIeCLkB8geYtW/200w.gif" height="170" alt="meme 1" />
-<!-- Thêm meme của bạn: dán thêm dòng dưới đây, thay LINK_GIF bằng link ảnh/GIF -->
-<!-- <img src="LINK_GIF" height="170" alt="meme 2" /> -->
-<!-- <img src="LINK_GIF" height="170" alt="meme 3" /> -->
-
-<br/>
-
-<sub><code>// it works on my machine ¯\_(ツ)_/¯</code></sub>
-
-</div>
-
-## 🤪 Fun facts
-
-```python
-while True:
-    if bug_found():
-        coffee += 1
-        try_again()
-    else:
-        print("Ship it! 🚀")
-        break
-```
 
 ## 📬 Let's connect
 
